@@ -194,7 +194,7 @@ namespace {
     BezierTP<dim> bzr_domain(bezier);
     bzr_domain.rescale_domain(domain);
 
-    switch (bezier.sign()) {
+    switch (bzr_domain.sign()) {
     case FuncSign::positive:
       return ImmersedCellStatusTmp::empty;
     case FuncSign::negative:

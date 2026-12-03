@@ -212,8 +212,10 @@ template<typename T> T Cylinder::eval_(const Point<3, T> &point) const
 {
   const Point<3, T> diff = point - this->origin_;
   const T proj = dot(diff, this->axis_);
-  // NOLINTNEXTLINE (readability-math-missing-parentheses)
-  return dot(diff, diff) - proj * proj - (this->radius_ * this->radius_);
+  // Component of diff orthogonal to the axis, formed before squaring: |diff|^2 - proj^2 cancels
+  // the axial terms only up to rounding, which makes phi depend on the axial coordinate.
+  const Point<3, T> perp = diff - proj * this->axis_;
+  return dot(perp, perp) - (this->radius_ * this->radius_);
 }
 
 template<typename T> Vector<T, 3> Cylinder::grad_(const Point<3, T> &point) const
@@ -221,12 +223,11 @@ template<typename T> Vector<T, 3> Cylinder::grad_(const Point<3, T> &point) cons
   const Point<3, T> diff = point - this->origin_;
   const T proj = dot(diff, this->axis_);
   // NOLINTNEXTLINE (readability-math-missing-parentheses)
-  return numbers::two * diff - numbers::two * proj * this->axis_;
+  return numbers::two * (diff - proj * this->axis_);
 }
 
 template<typename T> auto Cylinder::hessian_(const Point<3, T> & /*point*/) const -> Hessian<T>
 {
-  return Hessian<T>{ numbers::two, numbers::zero, numbers::zero, numbers::two, numbers::zero, numbers::two };
   Hessian<T> hess;
   for (int i = 0, ij = 0; i < 3; ++i) {
     for (int j = i; j < 3; ++j, ++ij) {
