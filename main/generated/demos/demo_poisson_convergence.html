@@ -123,13 +123,11 @@ defined implicitly as the complement of a disk:</p>
 <p>where <span class="math notranslate nohighlight">\(D_R(\mathbf{c})\)</span> is a disk of radius <span class="math notranslate nohighlight">\(R = 0.2\)</span> centered at
 <span class="math notranslate nohighlight">\(\mathbf{c} = (0.5, 0.5)\)</span>. The Poisson problem reads:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   -\nabla^{2} u &amp;= f \quad \text{in } \Omega, \\
   u &amp;= u_D \quad \text{on } \Gamma_{D}, \\
   \nabla u \cdot \mathbf{n} &amp;= g \quad \text{on } \Gamma_{N}.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\Gamma_D\)</span> consists of the outer boundary (the four edges of the
 square) and <span class="math notranslate nohighlight">\(\Gamma_N\)</span> is the unfitted boundary (the circular hole).</p>
 </section>
@@ -145,12 +143,11 @@ directly in the linear form.</p></li>
 consistent, symmetric, and stable formulation.</p></li>
 </ol>
 <section id="nitsche-s-method">
-<h3>Nitsche’s Method<a class="headerlink" href="#nitsche-s-method" title="Link to this heading"></a></h3>
+<span id="nitsches-method"></span><h3>Nitsche’s Method<a class="headerlink" href="#nitsche-s-method" title="Link to this heading"></a></h3>
 <p>When using Nitsche’s method, the bilinear form is modified to include
 boundary terms:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   a(u, v) &amp;= \int_{\Omega} \nabla u \cdot \nabla v \, \mathrm{d}x
            - \int_{\Gamma_N} (\nabla u \cdot \mathbf{n}) v \, \mathrm{d}s
            - \int_{\Gamma_N} u (\nabla v \cdot \mathbf{n}) \, \mathrm{d}s
@@ -158,8 +155,7 @@ boundary terms:</p>
   L(v)    &amp;= \int_{\Omega} f v \, \mathrm{d}x
            - \int_{\Gamma_N} u_D (\nabla v \cdot \mathbf{n}) \, \mathrm{d}s
            + \frac{\beta}{h} \int_{\Gamma_N} u_D v \, \mathrm{d}s,
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\beta &gt; 0\)</span> is a stabilization parameter (chosen here as
 <span class="math notranslate nohighlight">\(\beta = 6k^2\)</span> for polynomials of degree <span class="math notranslate nohighlight">\(k\)</span>), and <span class="math notranslate nohighlight">\(h\)</span> is the mesh size.
 The first boundary term ensures consistency, the second, symmetry,

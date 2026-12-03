@@ -262,12 +262,10 @@ to generate more complex implicit domains. The available TPMSs are:</p>
 <li><p><a class="reference external" href="https://en.wikipedia.org/wiki/Gyroid">Schoen gyroid</a>, defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
   \phi(x,y,z) = \sin(\alpha x) \cos(\beta y) + \sin(\beta y) \cos(\gamma z)
 + \sin(\gamma z) \cos(\alpha x)
-\end{align}
-\]</div>
+\end{align}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_schoen</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Schoen</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -276,13 +274,11 @@ to generate more complex implicit domains. The available TPMSs are:</p>
 defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   \phi(x,y,z) &amp;=   4 \cos(\alpha x) \cos(\beta y) \cos(\gamma z)
         - \cos(2\alpha x) \cos(2\beta y)\\ &amp;- \cos(2\beta y) \cos(2\gamma z)
         - \cos(\gamma z) \cos(2\alpha x)
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_schoeniwp</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Schoen_IWP</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -291,13 +287,11 @@ defined as:</p></li>
 defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   \phi(x,y,z) &amp;= 2 \left(\cos(\alpha x) \cos(\beta y) + \cos(\beta y) \cos(\gamma z)
              + \cos(\gamma z) \cos(\alpha x)\right)\\
              &amp;- \cos(2\alpha  x) - \cos(2\beta  y) - \cos(2\gamma z))
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_schoenfrd</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Schoen_FRD</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -306,13 +300,11 @@ defined as:</p></li>
 defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   \phi(x,y,z) &amp;= \cos(2\alpha x) \sin(\beta y) \cos(\gamma z)
         + \cos(\alpha x) \cos(2\beta y) \sin(\gamma z)\\
         &amp;+ \sin(\alpha x) \cos(\beta y) \cos(2\gamma z)
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_fischerkochs</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Fischer_Koch_S</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -321,12 +313,10 @@ defined as:</p></li>
 defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
   \phi(x,y,z) = \cos(\alpha x) \cos(\beta y) \cos(\gamma z)
 - \sin(\alpha x) \sin(\beta y) \sin(\gamma z)
-\end{align}
-\]</div>
+\end{align}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_schwarzd</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Schwarz_Diamond</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>
@@ -335,11 +325,9 @@ defined as:</p></li>
 defined as:</p></li>
 </ul>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
   \phi(x,y,z) = \cos(\alpha x) + \cos(\beta y) + \cos(\gamma z)
-\end{align}
-\]</div>
+\end{align}\]</div>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">func_schwarzp</span> <span class="o">=</span> <span class="n">qugar</span><span class="o">.</span><span class="n">impl</span><span class="o">.</span><span class="n">create_Schwarz_Primitive</span><span class="p">(</span><span class="n">periods</span><span class="o">=</span><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">])</span>
 </pre></div>
 </div>

@@ -121,10 +121,8 @@ the equilibrium equations under applied boundary conditions.</p>
 <p>The variational problem is derived from the principle of virtual work.
 We seek <span class="math notranslate nohighlight">\(\mathbf{u} \in V\)</span> such that:</p>
 <div class="math notranslate nohighlight">
-\[
-\int_{\Omega} \mathbf{P}(\mathbf{u}) : \nabla \mathbf{v} \, {\rm d} x = 0
-\quad \forall \ \mathbf{v} \in V_0,
-\]</div>
+\[\int_{\Omega} \mathbf{P}(\mathbf{u}) : \nabla \mathbf{v} \, {\rm d} x = 0
+\quad \forall \ \mathbf{v} \in V_0,\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mathbf{P}\)</span> is the first Piola-Kirchhoff stress tensor,
 <span class="math notranslate nohighlight">\(\mathbf{v}\)</span> is a test function from the space <span class="math notranslate nohighlight">\(V_0\)</span> (functions
 vanishing on the Dirichlet boundary), and <span class="math notranslate nohighlight">\(V\)</span> is the function space
@@ -132,17 +130,13 @@ for the displacement.</p>
 <p>The first Piola-Kirchhoff stress tensor <span class="math notranslate nohighlight">\(\mathbf{P}\)</span> is related to the
 strain energy density function <span class="math notranslate nohighlight">\(\psi\)</span> by:</p>
 <div class="math notranslate nohighlight">
-\[
-\mathbf{P} = \frac{\partial \psi}{\partial \mathbf{F}}
-\]</div>
+\[\mathbf{P} = \frac{\partial \psi}{\partial \mathbf{F}}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mathbf{F} = \mathbf{I} + \nabla \mathbf{u}\)</span> is the deformation
 gradient.</p>
 <p>For a compressible neo-Hookean material, the strain energy density
 function <span class="math notranslate nohighlight">\(\psi\)</span> is given by:</p>
 <div class="math notranslate nohighlight">
-\[
-\psi(\mathbf{F}) = \frac{\mu}{2} (I_C - 3) - \mu \ln(J) + \frac{\lambda}{2} (\ln(J))^2
-\]</div>
+\[\psi(\mathbf{F}) = \frac{\mu}{2} (I_C - 3) - \mu \ln(J) + \frac{\lambda}{2} (\ln(J))^2\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mu\)</span> and <span class="math notranslate nohighlight">\(\lambda\)</span> are the Lamé parameters,
 <span class="math notranslate nohighlight">\(I_C = \text{tr}(\mathbf{C})\)</span> is the first invariant of the right
 Cauchy-Green deformation tensor

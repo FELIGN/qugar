@@ -118,31 +118,25 @@ about the immersed setting), and the finite element space <span class="math notr
 over the mesh <span class="math notranslate nohighlight">\(\mathcal{T}(\Omega)\)</span>. The Poisson problem reads:
 Finding <span class="math notranslate nohighlight">\(u \in V\)</span> such that</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   - \nabla^{2} u &amp;= f \quad {\rm in} \ \Omega, \\
   u &amp;= 0 \quad {\rm on} \ \Gamma_{D}, \\
   \nabla u \cdot n &amp;= g \quad {\rm on} \ \Gamma_{N}.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(f\)</span> and <span class="math notranslate nohighlight">\(g\)</span> are input data and <span class="math notranslate nohighlight">\(n\)</span> denotes the outward directed
 boundary normal. The variational problem reads: find <span class="math notranslate nohighlight">\(u \in V_D\)</span> such
 that</p>
 <div class="math notranslate nohighlight">
-\[
-a(u, v) = L(v) \quad \forall \ v \in V_0,
-\]</div>
+\[a(u, v) = L(v) \quad \forall \ v \in V_0,\]</div>
 <p>where <span class="math notranslate nohighlight">\(V_D\)</span> is the space of functions that satisfy the Dirichlet
 boundary conditions, <span class="math notranslate nohighlight">\(V_0\)</span> is the space of test functions that
 vanish on the Dirichlet boundary <span class="math notranslate nohighlight">\(\Gamma_D\)</span>, and <span class="math notranslate nohighlight">\(a(u, v)\)</span> and
 <span class="math notranslate nohighlight">\(L(v)\)</span> are the bilinear and linear forms defined as:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   a(u, v) &amp;:= \int_{\Omega} \nabla u \cdot \nabla v \, {\rm d} x, \\
   L(v)    &amp;:= \int_{\Omega} f v \, {\rm d} x + \int_{\Gamma_{N}} g v \, {\rm d} s.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>In this demo we consider a domain <span class="math notranslate nohighlight">\(\Omega\)</span> that is the <em>classical</em>
 plate with hole defined as a square domain <span class="math notranslate nohighlight">\([0,1]^2\)</span> and the hole has
 radius <span class="math notranslate nohighlight">\(R=0.3\)</span> and it is centered at <span class="math notranslate nohighlight">\((0,0)\)</span> (see the figure below).
@@ -152,13 +146,11 @@ complement <span class="math notranslate nohighlight">\(\Gamma_D=\partial\Omega\
 <p>For the Poisson problem we consider the following a manufactured
 solution (see figure below):</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   u(x,y) &amp;= \sin(\pi x) \sin(\pi y), \\
   f(x,y) &amp;= -\Delta u, \\
   g(x,y) &amp;= \nabla u \cdot n.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head text-center"><p>Plate with hole unfitted domain</p></th>

@@ -123,13 +123,11 @@ defined implicitly as the complement of a disk:</p>
 <p>where <span class="math notranslate nohighlight">\(D_R(\mathbf{c})\)</span> is a disk of radius <span class="math notranslate nohighlight">\(R = 0.2\)</span> centered at
 <span class="math notranslate nohighlight">\(\mathbf{c} = (0.5, 0.5)\)</span>. The linear elasticity problem reads:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   -\nabla \cdot \sigma(\mathbf{u}) &amp;= \mathbf{f} \quad \text{in } \Omega, \\
   \mathbf{u} &amp;= \mathbf{u}_D \quad \text{on } \Gamma_{D}, \\
   \sigma(\mathbf{u}) \cdot \mathbf{n} &amp;= \mathbf{g} \quad \text{on } \Gamma_{N}.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mathbf{u}\)</span> is the displacement field, <span class="math notranslate nohighlight">\(\mathbf{f}\)</span> is the body force,
 <span class="math notranslate nohighlight">\(\mathbf{g}\)</span> is the traction force, and <span class="math notranslate nohighlight">\(\mathbf{n}\)</span> is the outward unit normal.
 The stress tensor <span class="math notranslate nohighlight">\(\sigma(\mathbf{u})\)</span> is related to the strain tensor
@@ -153,12 +151,11 @@ directly in the linear form.</p></li>
 <span class="math notranslate nohighlight">\(\mathbf{u} = \mathbf{u}_D\)</span> on <span class="math notranslate nohighlight">\(\Gamma_N\)</span> using Nitsche’s method.</p></li>
 </ol>
 <section id="nitsche-s-method-for-elasticity">
-<h3>Nitsche’s Method for Elasticity<a class="headerlink" href="#nitsche-s-method-for-elasticity" title="Link to this heading"></a></h3>
+<span id="nitsches-method-for-elasticity"></span><h3>Nitsche’s Method for Elasticity<a class="headerlink" href="#nitsche-s-method-for-elasticity" title="Link to this heading"></a></h3>
 <p>When using Nitsche’s method, the bilinear form is modified to include
 boundary terms:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   a(\mathbf{u}, \mathbf{v}) &amp;= \int_{\Omega} \sigma(\mathbf{u}) : \varepsilon(\mathbf{v}) \, \mathrm{d}x
            - \int_{\Gamma_N} (\sigma(\mathbf{u}) \cdot \mathbf{n}) \cdot \mathbf{v} \, \mathrm{d}s
            - \int_{\Gamma_N} \mathbf{u} \cdot (\sigma(\mathbf{v}) \cdot \mathbf{n}) \, \mathrm{d}s
@@ -166,8 +163,7 @@ boundary terms:</p>
   L(\mathbf{v})    &amp;= \int_{\Omega} \mathbf{f} \cdot \mathbf{v} \, \mathrm{d}x
            - \int_{\Gamma_N} \mathbf{u}_D \cdot (\sigma(\mathbf{v}) \cdot \mathbf{n}) \, \mathrm{d}s
            + \frac{\beta}{h} \int_{\Gamma_N} \mathbf{u}_D \cdot \mathbf{v} \, \mathrm{d}s,
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\beta &gt; 0\)</span> is a stabilization parameter (chosen here as
 <span class="math notranslate nohighlight">\(\beta = 30 k^2\)</span> for polynomials of degree <span class="math notranslate nohighlight">\(k\)</span>), and <span class="math notranslate nohighlight">\(h\)</span> is the mesh size.
 The boundary terms ensure consistency, symmetry, and stability.</p>

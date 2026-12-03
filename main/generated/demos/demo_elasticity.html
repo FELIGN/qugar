@@ -118,41 +118,31 @@ about the immersed setting), and the vector finite element space <span class="ma
 over the mesh <span class="math notranslate nohighlight">\(\mathcal{T}(\Omega)\)</span>. The linear elasticity problem reads:
 Finding <span class="math notranslate nohighlight">\(\mathbf{u} \in V\)</span> such that</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   -\nabla \cdot \sigma(\mathbf{u}) &amp;= \mathbf{f} \quad {\rm in} \ \Omega, \\
   \mathbf{u} &amp;= \mathbf{u}_D \quad {\rm on} \ \Gamma_{D}, \\
   \sigma(\mathbf{u}) \cdot \mathbf{n} &amp;= \mathbf{g} \quad {\rm on} \ \Gamma_{N}.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mathbf{f}\)</span> is a body force, <span class="math notranslate nohighlight">\(\mathbf{g}\)</span> is a traction force, and <span class="math notranslate nohighlight">\(\mathbf{n}\)</span> denotes the outward directed
 boundary normal. The stress tensor <span class="math notranslate nohighlight">\(\sigma\)</span> is related to the strain tensor <span class="math notranslate nohighlight">\(\varepsilon\)</span> by the constitutive relation:</p>
 <div class="math notranslate nohighlight">
-\[
-\sigma(\mathbf{u}) = 2\mu\varepsilon(\mathbf{u}) + \lambda\text{tr}(\varepsilon(\mathbf{u}))I
-\]</div>
+\[\sigma(\mathbf{u}) = 2\mu\varepsilon(\mathbf{u}) + \lambda\text{tr}(\varepsilon(\mathbf{u}))I\]</div>
 <p>where <span class="math notranslate nohighlight">\(\mu\)</span> and <span class="math notranslate nohighlight">\(\lambda\)</span> are the Lamé parameters, <span class="math notranslate nohighlight">\(\text{tr}\)</span> is the trace operator, and <span class="math notranslate nohighlight">\(I\)</span> is the identity tensor. The strain tensor is defined as:</p>
 <div class="math notranslate nohighlight">
-\[
-\varepsilon(\mathbf{u}) = \frac{1}{2}(\nabla\mathbf{u} + \nabla\mathbf{u}^T)
-\]</div>
+\[\varepsilon(\mathbf{u}) = \frac{1}{2}(\nabla\mathbf{u} + \nabla\mathbf{u}^T)\]</div>
 <p>The variational problem reads: find <span class="math notranslate nohighlight">\(\mathbf{u} \in V_D\)</span> such
 that</p>
 <div class="math notranslate nohighlight">
-\[
-a(\mathbf{u}, \mathbf{v}) = L(\mathbf{v}) \quad \forall \ \mathbf{v} \in V_0,
-\]</div>
+\[a(\mathbf{u}, \mathbf{v}) = L(\mathbf{v}) \quad \forall \ \mathbf{v} \in V_0,\]</div>
 <p>where <span class="math notranslate nohighlight">\(V_D\)</span> is the space of functions that satisfy the Dirichlet
 boundary conditions, <span class="math notranslate nohighlight">\(V_0\)</span> is the space of test functions that
 vanish on the Dirichlet boundary <span class="math notranslate nohighlight">\(\Gamma_D\)</span>, and <span class="math notranslate nohighlight">\(a(\mathbf{u}, \mathbf{v})\)</span> and
 <span class="math notranslate nohighlight">\(L(\mathbf{v})\)</span> are the bilinear and linear forms defined as:</p>
 <div class="math notranslate nohighlight">
-\[\begin{split}
-\begin{align}
+\[\begin{split}\begin{align}
   a(\mathbf{u}, \mathbf{v}) &amp;:= \int_{\Omega} \sigma(\mathbf{u}) : \varepsilon(\mathbf{v}) \, {\rm d} x, \\
   L(\mathbf{v})    &amp;:= \int_{\Omega} \mathbf{f} \cdot \mathbf{v} \, {\rm d} x + \int_{\Gamma_{N}} \mathbf{g} \cdot \mathbf{v} \, {\rm d} s.
-\end{align}
-\end{split}\]</div>
+\end{align}\end{split}\]</div>
 <p>In this demo we consider a domain <span class="math notranslate nohighlight">\(\Omega\)</span> that is a Schoen gyroid
 inside a cube <span class="math notranslate nohighlight">\([0,1]^3\)</span> (see figure below).
 For the boundary conditions, we fix the bottom face (<span class="math notranslate nohighlight">\(z=0\)</span>) and apply

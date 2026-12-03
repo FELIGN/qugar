@@ -118,12 +118,10 @@ and <span class="math notranslate nohighlight">\(\mathbf{F}:\bar\Omega\to\mathbb
 vector field, where <span class="math notranslate nohighlight">\(\bar\Omega\)</span> is the closure of <span class="math notranslate nohighlight">\(\Omega\)</span>,
 the divergence theorem states:</p>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
   \int_{\Omega} \text{div} \textbf{F} \text{d} x = \int_{\Gamma} \textbf{F}
   \cdot \textbf{n}  {\rm d} s
-\end{align}
-\]</div>
+\end{align}\]</div>
 <p>where <span class="math notranslate nohighlight">\(\textbf{n}\)</span> is the outward pointing unit normal at almost each point on the boundary
 <span class="math notranslate nohighlight">\(\Gamma\)</span>.
 Check the <a class="reference external" href="https://en.wikipedia.org/wiki/Divergence_theorem">wikipedia entry</a> for further details.</p>
@@ -156,14 +154,12 @@ are the submeshes containing the cut, full, and empty cells, respectively, and a
 <p>Thus, the volumetric integral over <span class="math notranslate nohighlight">\(\Omega\)</span> will be approximated as the integral over
 <span class="math notranslate nohighlight">\(\mathcal{T}_{\text{full}}\)</span> and <span class="math notranslate nohighlight">\(\mathcal{T}_{\text{cut}}\)</span> as</p>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
 \int_{\Omega} \text{div} \textbf{F} \text{d} x \approx
 \sum_{\tau\in\mathcal{T}_{\scriptsize\mbox{full}}}\int_{\tau} \text{div} \textbf{F} \text{d} x +
 \sum_{\tau\in\mathcal{T}_{\scriptsize\mbox{cut}}}\int_{\tau\cap\Omega}
 {\rm div} \textbf{F} \text{d} x
-\end{align}
-\]</div>
+\end{align}\]</div>
 <p>The integrals over the full cells in <span class="math notranslate nohighlight">\(\mathcal{T}_{\text{full}}\)</span> are computed
 using DOLFINx standard capabilities. However, the integrals over the active part
 of the cut cells (<span class="math notranslate nohighlight">\(\tau\cap\Omega,\,\forall\tau\in\mathcal{T}_{\text{cut}}\)</span>) will be computed
@@ -196,16 +192,14 @@ we will use special quadrature rules defined over the cut cells <span class="mat
 <span class="math notranslate nohighlight">\(\mathcal{T}_{\text{full}}\)</span>).</p>
 <p>Thus, the surface integral of the divergence theorem will be approximated as</p>
 <div class="math notranslate nohighlight">
-\[
-\begin{align}
+\[\begin{align}
 \int_{\Gamma} \textbf{F} \cdot \textbf{n}  {\rm d} s \approx
 \sum_{\zeta\in\mathcal{F}_{\scriptsize\mbox{full}}}\int_{\zeta} \textbf{F} \cdot \textbf{n}
 {\rm d} s + \sum_{\zeta\in\mathcal{F}_{\scriptsize\mbox{cut}}}\int_{\zeta\cap\mathcal{F}}
 \textbf{F} \cdot \textbf{n}  {\rm d} s
 + \sum_{\tau\in\mathcal{T}_{\scriptsize\mbox{cut}}}\int_{\tau\cap\Gamma_{\text{unf}}}
 \textbf{F} \cdot \textbf{n}  {\rm d} s
-\end{align}
-\]</div>
+\end{align}\]</div>
 <p>In this demo, we will use QUGaR (and FEniCSx) to compute all the integrals
 defined above. For that purpose, we consider the following setup:</p>
 <ul class="simple">
